@@ -1,0 +1,112 @@
+
+.delivery-form {
+  padding: 2rem;
+  background: rgba(249, 249, 249, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.delivery-form h2 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+.delivery-form label {
+  display: block;
+  font-weight: 600;
+  color: #34495e;
+}
+
+.delivery-form input,
+.delivery-form textarea,
+.delivery-form select {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border 0.3s ease;
+}
+
+.delivery-form input:focus,
+.delivery-form textarea:focus,
+.delivery-form select:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.btn {
+  text-align: center;
+  margin-top: 0.1rem;
+}
+
+.btn button {
+  background: #3498db;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn button:hover {
+  background: #2980b9;
+}
+
+.history {
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.history h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+.commande-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.commande-card p {
+  margin: 0.3rem 0;
+}
+
+.commande-card button {
+  margin-right: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: opacity 0.3s ease;
+}
+
+.commande-card button:hover {
+  opacity: 0.8;
+}
+
+.commande-card button:nth-child(1) {
+  background: #27ae60;
+  color: white;
+}
+
+.commande-card button:nth-child(2) {
+  background: #e67e22;
+  color: white;
+}
+
+.commande-card button:nth-child(3) {
+  background: #e74c3c;
+  color: white;
+}
+
+
+

@@ -1,0 +1,26 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 40px;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+    color: #fff;
+}
+
+
+.hero-text p {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 30px;
+}
+.hero-image img {
+  max-width: 400px;
+}

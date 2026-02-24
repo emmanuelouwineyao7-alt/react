@@ -1,0 +1,173 @@
+{
+  "users": [],
+  "commandes": [
+    {
+      "id": "1771607539600",
+      "date": 1771607539600,
+      "nomComplet": "OUWINE Yao Emmanuel",
+      "numero": "91438102",
+      "email": "emmanuelouwineyao7@gmail.com",
+      "adresseDeLivraison": "kozah",
+      "statut": "Annulée",
+      "service": {
+        "id": 1,
+        "name": "Services de base"
+      },
+      "livraison": {
+        "id": 5,
+        "name": "Courses et épicerie"
+      },
+      "paiement": {
+        "id": 3,
+        "nom": "Mobile Money"
+      }
+    },
+    {
+      "id": "1771607716063",
+      "date": 1771607716063,
+      "nomComplet": "BAKA Koffi",
+      "numero": "91205236",
+      "email": "prenamrodrigue@gmail.com",
+      "adresseDeLivraison": "kozah",
+      "statut": "Annulée",
+      "service": {
+        "id": 1,
+        "name": "Services de base"
+      },
+      "livraison": {
+        "id": 4,
+        "name": "Livraison de repas"
+      },
+      "paiement": {
+        "id": 3,
+        "nom": "Mobile Money"
+      }
+    },
+    {
+      "id": "1771625759361",
+      "date": 1771625759361,
+      "nomComplet": "AMAH Kwatcha",
+      "numero": "92332743",
+      "email": "azer@gmail.com",
+      "adresseDeLivraison": "kozah",
+      "statut": "Confirmée",
+      "service": {
+        "id": 2,
+        "name": "Services spécialisé"
+      },
+      "livraison": {
+        "id": 1,
+        "name": "Livraison standard"
+      },
+      "paiement": {
+        "id": 2,
+        "nom": "Carte bancaire"
+      }
+    },
+    {
+      "id": "1771627424250",
+      "date": 1771627424250,
+      "nomComplet": "ANANI Classou",
+      "numero": "90857810",
+      "email": "anani@gmail.com",
+      "adresseDeLivraison": "Baguida",
+      "statut": "Confirmée",
+      "service": {
+        "id": 1,
+        "name": "Services de base"
+      },
+      "livraison": {
+        "id": 6,
+        "name": "Livraison de colis e-commerce"
+      },
+      "paiement": {
+        "id": 2,
+        "nom": "Carte bancaire"
+      }
+    },
+    {
+      "id": "1771660672526",
+      "date": 1771660672526,
+      "nomComplet": "WAGBE Aboubacar",
+      "numero": "91205236",
+      "email": "abou@gmail.com",
+      "adresseDeLivraison": "Blitta",
+      "statut": "Confirmée",
+      "service": {
+        "id": 1,
+        "name": "Services de base"
+      },
+      "livraison": {
+        "id": 5,
+        "name": "Courses et épicerie"
+      },
+      "paiement": {
+        "id": 2,
+        "nom": "Carte bancaire"
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "name": "Services de base",
+      "description": "Ce service est composé de 3 type de livraison : les Livraisons standard, les Livraisons express et les Livraisons programmée.",
+      "type": "- Livraison standard : acheminement des colis ou repas dans un délai normal (souvent 24–72h pour colis, ou quelques heures pour repas).",
+      "type1": "- Livraison express : service rapide, parfois en quelques heures ou le jour même.",
+      "type2": "- Livraison programmée : le client choisit une date et une heure précise."
+    },
+    {
+      "id": "2",
+      "name": "Services spécialisée",
+      "description": "Ce service est composé de 4 type de livraison : les Livraisons de repas, les Livraisons de course et épicerie, les Livraisons programmée, les Livraisons de colis e-commerce et les Livraison de documents",
+      "type": "- Livraison de repas : partenariat avec restaurants, fast-foods, traiteurs.",
+      "type1": "- Courses et épicerie : livraison de produits alimentaires et ménagers depuis supermarchés.",
+      "type2": "- Livraison de colis e-commerce : transport des commandes en ligne vers les clients.",
+      "type3": "- Livraison de documents : service rapide pour papiers importants (contrats, dossiers)."
+    }
+  ],
+  "livraisons": [
+    {
+      "id": "1",
+      "name": "Livraison standard"
+    },
+    {
+      "id": "2",
+      "name": "Livraison express"
+    },
+    {
+      "id": "3",
+      "name": "Livraison programmée"
+    },
+    {
+      "id": "4",
+      "name": "Livraison de repas"
+    },
+    {
+      "id": "5",
+      "name": "Courses et épicerie"
+    },
+    {
+      "id": "6",
+      "name": "Livraison de colis e-commerce"
+    },
+    {
+      "id": "7",
+      "name": "Livraison de Documents"
+    }
+  ],
+  "paiements": [
+    {
+      "id": "1",
+      "nom": "Espèces à la livraison"
+    },
+    {
+      "id": "2",
+      "nom": "Carte bancaire"
+    },
+    {
+      "id": "3",
+      "nom": "Mobie Money"
+    }
+  ]
+}
